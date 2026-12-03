@@ -1,0 +1,35 @@
+{
+  "name": "buffer",
+  "displayName": "Buffer",
+  "version": "1.0.2",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Plan, schedule, and publish social media posts with Buffer, manage your queue and ideas, and analyze performance across your connected channels.",
+  "author": {
+    "name": "Buffer"
+  },
+  "homepage": "https://developers.buffer.com/guides/integrations/mcp.html",
+  "repository": "https://github.com/bufferapp/buffer-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "buffer",
+    "social media",
+    "scheduling",
+    "publishing",
+    "content calendar",
+    "queue",
+    "analytics",
+    "ideas",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "buffer",
+    "social media",
+    "scheduling",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
