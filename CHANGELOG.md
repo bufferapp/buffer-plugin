@@ -6,6 +6,7 @@ All notable changes to this plugin will be documented here.
 
 - Moved to Buffer's own repository, with Buffer as author and copyright holder alongside Cursor. Versions 1.0.0 and 1.0.1 were published by Cursor from `cursor/plugins`.
 - README: matched today's MCP server (removed the GraphQL tools and `buffer://schema` resource, added the tag tools), showed `"placement": "server"` in the config example, and rewrote install and sign-in steps so they don't name a specific app.
+- Rewrote the plugin description to cover planning, publishing, the queue, ideas, and analytics.
 - LICENSE: added Buffer's copyright and a note that the Buffer name and logo are not licensed.
 
 ## 1.0.1 — hosted placement

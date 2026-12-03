@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Manage social media with Buffer: draft, schedule, and publish posts across connected channels, manage the queue and ideas, and review post performance.",
+  "description": "Plan, schedule, and publish social media posts with Buffer, manage your queue and ideas, and analyze performance across your connected channels.",
   "author": {
     "name": "Buffer"
   },
