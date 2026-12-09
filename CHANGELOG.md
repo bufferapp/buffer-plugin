@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.3 (README that stays accurate)
+
+- README: removed the tool table and the prompt line. The hosted server lists its tools live, so the README no longer repeats them and new or changed tools can't make it stale.
+- README: cut "Before you connect" to the account and rate-limit facts, and Notes to the publishing safety advice and the line that the hosted server is the source of truth. Dropped the connected-channel requirement and details the server controls (plan quotas, quota reporting, organization selection, metrics refresh, draft and reminder behavior).
+
 ## 1.0.2 (Buffer-owned repo)
 
 - Moved to Buffer's own repository, with Buffer as author and copyright holder alongside Cursor. Versions 1.0.0 and 1.0.1 were published by Cursor from `cursor/plugins`.
