@@ -2,6 +2,10 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.0.4 (current Buffer logo)
+
+- Logo: replaced the 2019 navy mark with Buffer's current green mark, from the logo buffer.com publishes, on a 512×512 white tile. The white tile keeps the dark-green mark readable on dark themes.
+
 ## 1.0.3 (README that stays accurate)
 
 - README: removed the tool table and the prompt line. The hosted server lists its tools live, so the README no longer repeats them and new or changed tools can't make it stale.
